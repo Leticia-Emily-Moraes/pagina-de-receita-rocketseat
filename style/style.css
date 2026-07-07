@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Alice&display=swap');
+
+
+:root{
+    --heading1: normal 40px/140% "Alice";
+    --heading2: normal 24px/150% "Alice";
+    --paragraph: normal 16px/150% "Alice";
+
+    --background-color: #573824;
+    --surface-color: #F0E8C2;
+
+    --text-color-primary: #291B1A;
+    --text-color-secondary: #573A37;
+    --text-color-on-bg: #F0E8C2;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    position: relative;
+    min-height: 100vdh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 0;
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: linear-gradient(rgba(87, 56, 36, 0.6), rgba(87, 56, 36, 0.6)), url('../assets/main-image.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    transform: scale(1.1);
+    z-index: -1;
+}
+
+main{
+    width: 100%;
+    max-width: 800px;
+    background-color: var(--surface-color);
+    padding: 24px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+p, ul{
+    font: var(--paragraph);
+    color: var(--text-color-secondary);
+}
+
+h1{
+    font: var(--heading1);
+    color: var(--text-color-primary);
+}
+
+h2{
+    font: var(--heading2);
+    color: var(--text-color-primary);
+    margin-bottom: 4px;
+}
+
+header img{
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 0px 24px 24px 24px;
+}
+
+section article#about aside{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+section article#about ul{
+    list-style: none;
+}
+
+section article#ingredientes ul{
+    padding-left: 24px;
+}
+
+footer{
+    padding: 24px;
+    display: flex;
+    gap: 6px;
+    font: var(--paragraph);
+    color: var(--text-color-on-bg);
+}
+
+footer p,a{
+    font: var(--paragraph);
+    color: var(--text-color-on-bg);
+}
